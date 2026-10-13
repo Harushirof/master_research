@@ -1,0 +1,39 @@
+Fgenから出したもの
+260925_1891
+>> main_10byou_0_1Hz_kiroku
+max = 6.838258e-01, min = -6.838246e-01 
+max(v)= 6.835346e-01 min(v)=-6.835356e-01 
+fc obtained by Hirbert transform = 4.807692e+04 
+std(zcf)=1.727141e-11 
+kiroku =
+   1.0e-10 *
+    0.0194    0.1727
+max = 6.837067e-01, min = -6.837053e-01 
+max(v)= 6.834143e-01 min(v)=-6.834126e-01 
+fc obtained by Hirbert transform = 4.807692e+04 
+std(zcf)=1.721217e-11 
+kiroku =
+   1.0e-10 *
+    0.0194    0.1727
+    0.0105    0.1721
+
+
+
+260925_1892
+>> main_10byou_0_1Hz_kiroku
+max = 6.750510e-01, min = -6.750504e-01 
+max(v)= 6.750435e-01 min(v)=-6.750446e-01 
+fc obtained by Hirbert transform = 4.807685e+04 
+std(zcf)=4.644067e-10 
+kiroku =
+   1.0e-09 *
+    0.1729    0.4644
+    0.0011    0.0172
+max = 6.750514e-01, min = -6.750516e-01 
+max(v)= 6.750555e-01 min(v)=-6.750553e-01 
+fc obtained by Hirbert transform = 4.807685e+04 
+std(zcf)=6.687038e-10 
+kiroku =
+   1.0e-09 *
+    0.1729    0.4644
+    0.3703    0.6687
