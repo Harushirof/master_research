@@ -1,0 +1,41 @@
+黄色とつないでないやつ
+F1
+
+>> main_10byou_0_1Hz_kiroku
+max = 6.745906e-01, min = -6.745916e-01 
+max(v)= 6.745832e-01 min(v)=-6.745829e-01 
+fc obtained by Hirbert transform = 4.807711e+04 
+std(zcf)=4.708962e-11 
+kiroku =
+   1.0e-09 *
+    0.0216    0.0471
+    0.3703    0.6687
+max = 6.745914e-01, min = -6.745916e-01 
+max(v)= 6.745838e-01 min(v)=-6.745836e-01 
+fc obtained by Hirbert transform = 4.807711e+04 
+std(zcf)=4.826348e-11 
+kiroku =
+   1.0e-10 *
+    0.2160    0.4709
+    0.2190    0.4826
+
+
+
+黄色、赤い電源全部外した。261013_0332
+>> main_10byou_0_1Hz_kiroku
+max = 6.769916e-01, min = -6.769910e-01 
+max(v)= 6.769902e-01 min(v)=-6.769929e-01 
+fc obtained by Hirbert transform = 4.807711e+04 
+std(zcf)=5.528707e-11 
+kiroku =
+   1.0e-10 *
+    0.2432    0.5529
+    0.2190    0.4826
+max = 6.769930e-01, min = -6.769959e-01 
+max(v)= 6.769964e-01 min(v)=-6.769951e-01 
+fc obtained by Hirbert transform = 4.807711e+04 
+std(zcf)=8.555205e-11 
+kiroku =
+   1.0e-10 *
+    0.2432    0.5529
+    0.3451    0.8555
