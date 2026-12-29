@@ -1,0 +1,174 @@
+{
+ "beta_alone": {
+  "file": "261209_1901",
+  "dur_s": 211.1,
+  "carrier_offset_Hz": -11.4159,
+  "slow_period_s": 140.5,
+  "slow_amp_ns": 4.54,
+  "resid_after_sine_rms_ns": 1.57,
+  "local_freq_ptp_mHz": 8.73,
+  "lt1Hz_med_ps": 78.1,
+  "lt1Hz_IQR": [
+   39.5,
+   118.0
+  ],
+  "lt10Hz_med_ps": 79.2,
+  "n_blocks": 20,
+  "white_ASD_10_480Hz_ps_rtHz": 0.44,
+  "peaks_Hz_dB": [
+   [
+    445.4,
+    49.2
+   ],
+   [
+    148.5,
+    45.7
+   ],
+   [
+    247.4,
+    38.6
+   ],
+   [
+    198.0,
+    35.3
+   ],
+   [
+    153.7,
+    32.0
+   ],
+   [
+    346.4,
+    32.8
+   ]
+  ]
+ },
+ "alpha_alone": {
+  "file": "261209_1902",
+  "dur_s": 212.8,
+  "carrier_offset_Hz": -11.4072,
+  "slow_period_s": 112.5,
+  "slow_amp_ns": 3.62,
+  "resid_after_sine_rms_ns": 1.91,
+  "local_freq_ptp_mHz": 8.63,
+  "lt1Hz_med_ps": 100.2,
+  "lt1Hz_IQR": [
+   67.7,
+   184.6
+  ],
+  "lt10Hz_med_ps": 101.5,
+  "n_blocks": 20,
+  "white_ASD_10_480Hz_ps_rtHz": 1.41,
+  "peaks_Hz_dB": [
+   [
+    197.9,
+    38.7
+   ],
+   [
+    148.4,
+    38.5
+   ],
+   [
+    455.7,
+    28.5
+   ],
+   [
+    247.4,
+    27.3
+   ],
+   [
+    346.4,
+    27.4
+   ],
+   [
+    445.3,
+    27.3
+   ]
+  ]
+ },
+ "alpha_sync": {
+  "file": "261209_1903",
+  "dur_s": 185.1,
+  "carrier_offset_Hz": -11.7842,
+  "slow_period_s": 150.0,
+  "slow_amp_ns": 2.36,
+  "resid_after_sine_rms_ns": 1.6,
+  "local_freq_ptp_mHz": 11.77,
+  "lt1Hz_med_ps": 66.1,
+  "lt1Hz_IQR": [
+   44.1,
+   98.7
+  ],
+  "lt10Hz_med_ps": 66.8,
+  "n_blocks": 17,
+  "white_ASD_10_480Hz_ps_rtHz": 0.95,
+  "peaks_Hz_dB": [
+   [
+    199.3,
+    39.0
+   ],
+   [
+    149.5,
+    39.0
+   ],
+   [
+    352.2,
+    36.1
+   ],
+   [
+    299.0,
+    35.9
+   ],
+   [
+    448.5,
+    35.5
+   ],
+   [
+    348.8,
+    34.5
+   ]
+  ]
+ },
+ "beta_sync": {
+  "file": "261209_1904",
+  "dur_s": 181.8,
+  "carrier_offset_Hz": -11.7978,
+  "slow_period_s": 150.0,
+  "slow_amp_ns": 5.18,
+  "resid_after_sine_rms_ns": 1.48,
+  "local_freq_ptp_mHz": 6.68,
+  "lt1Hz_med_ps": 133.4,
+  "lt1Hz_IQR": [
+   72.1,
+   205.7
+  ],
+  "lt10Hz_med_ps": 134.5,
+  "n_blocks": 17,
+  "white_ASD_10_480Hz_ps_rtHz": 0.37,
+  "peaks_Hz_dB": [
+   [
+    149.5,
+    55.0
+   ],
+   [
+    49.8,
+    40.9
+   ],
+   [
+    448.6,
+    41.0
+   ],
+   [
+    199.4,
+    39.5
+   ],
+   [
+    249.2,
+    37.9
+   ],
+   [
+    153.7,
+    34.9
+   ]
+  ]
+ }
+}
